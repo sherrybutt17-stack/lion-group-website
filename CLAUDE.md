@@ -222,3 +222,6 @@ The live site (theliongroup.us) promotes many unrelated offers: Real Estate, Fai
 - **Careers:** open positions; final fields; application destination (inbox/ATS/WP); secure resume storage; privacy/retention language and privacy page; EEO statement; whether to retire the SSN-collecting PDF (recommended); spam protection.
 - **Contact form:** destination and spam protection.
 - **Production path:** host the static build, or rebuild in Elementor. Also needed: a 301/410 map for removed URLs (`/real-estate/`, `/faith-fortune-club/`, `/business-life-development/`, etc.) and a decision on where `/health-care/` redirects. Nothing will be published without client approval and authorized access.
+
+## Delegation
+When handing work to a subagent, use the `worker` agent instead of `fork`, unless the task needs this conversation's full context.
